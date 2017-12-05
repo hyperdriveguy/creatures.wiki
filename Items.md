@@ -14,4 +14,5 @@ applicable:
   * Master Ball -> ExtremeCap
 * Ragecandybar -> Jello
 
-_Note: Maximum name length for item names is twelve characters long._
+_Note: Maximum name length for item names is twelve characters long._  
+__If you have ideas for items, list them below__
