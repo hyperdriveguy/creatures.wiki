@@ -5,7 +5,7 @@ implemented in other engines with some modification._
 There are many parts of which consist of the game engine:
 
 * [Battle System](https://github.com/hyperdriveguy/creatures/wiki/Battle-System)
-* Items
+* [Items](https://github.com/hyperdriveguy/creatures/wiki/Items)
 * Puesdo-items
 * Event System
 * Breeding
