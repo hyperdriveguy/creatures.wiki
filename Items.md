@@ -1,18 +1,32 @@
 The Names and effects items have will change from Pokemon Crystal.
-These are a few items, with their most similar item from Pokemon Crystal, if
-applicable:
+There are several different types of items, some of which have their own
+dedicated pockets in the player's pack.
 
-* Potion -> Mini Tonic
-  * Super Potion -> Tonic
-  * Hyper Potion -> Uber Tonic
-  * Max Potion -> ExtremeTonic
-* Elixer -> Serum
-  * Max Elixer -> Super Serum
+# Consumable items
+_Items that can only be used once._
+
+## Medicine
+_These items have medicinal properties. That heal HP or temporary status
+problems. Food also falls under this category._
+
+* Potion -> Mini Tonic (Heals 20 HP)
+  * Super Potion -> Tonic (Heals 50 HP)
+  * Hyper Potion -> Uber Tonic (Heals 200 HP)
+  * Max Potion -> ExtremeTonic (Completely heals)
+* Elixer -> Serum (Refreshes up to 10 Move Points of one move)
+  * Super Serum (Refreshes up to 10 Move Points of all moves)
+  * Max Elixer -> ExtemeSerum (Refreshes all move points)
+
+## Capsules
+_These items capture untamed creatures._
+
 * Pokeball -> AniCap (Animal Capsule)
   * Great Ball -> SuperCap
   * Ultra Ball -> HyperCap
   * Master Ball -> ExtremeCap
-* Ragecandybar -> Jello
 
 _Note: Maximum name length for item names is twelve characters long._  
-__If you have ideas for items, list them below__
+
+__Item ideas:__
+
+* Ragecandybar -> Jello (Heals 20 HP)
