@@ -6,8 +6,8 @@ There are many parts of which consist of the game engine:
 
 * [Battle System](https://github.com/hyperdriveguy/creatures/wiki/Battle-System)
 * [Items](https://github.com/hyperdriveguy/creatures/wiki/Items)
-* Story/Special Items
-* [Psuedo-items](https://github.com/hyperdriveguy/creatures/wiki/Psuedo-Items)
+* [Story Items](https://github.com/hyperdriveguy/creatures/wiki/Items#story-items)
+* [Psuedo-items](https://github.com/hyperdriveguy/creatures/wiki/Items#pseudo-items)
 * Event System
 * Breeding
 * Internal Clock
